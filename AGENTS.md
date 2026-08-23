@@ -38,7 +38,7 @@ Run `hostname` to identify yourself. Map to structural `machine` value:
 ## Session-End Protocol
 
 1. Commit all intended changes and push to origin.
-2. **Sync tokens**: run `make collect-codex` from `/Users/brettcoryell/Code/AI/token-burn`.
+2. **Sync token accounting**: run `make token-accounting-closeout` from `/Users/brettcoryell/Code/AI/token-burn`. This is only the token-accounting subroutine; it does not replace the rest of closeout.
 3. Record session context in OpenBrain (fetch-first upsert):
    - Registry: `session_ref: "project-registry-brettcoryell-site"`, permanent, source: "Codex"
    - Session note: `session_ref: "codex-<machine>-<date>-<topic>"`, expires 45 days, source: "Codex"
