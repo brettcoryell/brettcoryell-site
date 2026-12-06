@@ -1,0 +1,17 @@
+{
+  "name": "idm-build",
+  "private": true,
+  "type": "module",
+  "description": "Generates the brettcoryell.com writing section (map, writing index, articles, share images) from the in-defense-of-management repo. Output is static files committed to the site; Vercel does not run this.",
+  "scripts": {
+    "publish-writing": "node build.mjs",
+    "preview-fixture": "node build.mjs --fixture"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.2",
+    "marked": "^15.0.12",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

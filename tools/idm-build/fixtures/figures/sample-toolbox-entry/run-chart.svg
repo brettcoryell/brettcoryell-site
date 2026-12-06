@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="-apple-system,BlinkMacSystemFont,Inter,Segoe UI,system-ui,sans-serif">
+<line x1="48" y1="181.3" x2="704" y2="181.3" stroke="#5b7d99" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="48" y1="264" x2="704" y2="264" stroke="#5b7d99" stroke-width="1"/>
+<text x="704" y="173.3" text-anchor="end" font-size="13" fill="#4a5568">median</text>
+<polyline points="48.0,201.0 74.2,210.9 100.5,189.1 126.7,207.0 153.0,213.6 179.2,188.7 205.4,150.2 231.7,159.0 257.9,161.6 284.2,202.0 310.4,178.6 336.6,197.9 362.9,205.7 389.1,210.6 415.4,135.9 441.6,127.6 467.8,131.7 494.1,123.5 520.3,115.2 546.6,127.6 572.8,119.3 599.0,111.1 625.3,192.0 651.5,144.8 677.8,151.3 704.0,152.8" fill="none" stroke="#1a2332" stroke-width="1.5"/>
+<circle cx="48.0" cy="201.0" r="3.5" fill="#1a2332"/>
+<circle cx="74.2" cy="210.9" r="3.5" fill="#1a2332"/>
+<circle cx="100.5" cy="189.1" r="3.5" fill="#1a2332"/>
+<circle cx="126.7" cy="207.0" r="3.5" fill="#1a2332"/>
+<circle cx="153.0" cy="213.6" r="3.5" fill="#1a2332"/>
+<circle cx="179.2" cy="188.7" r="3.5" fill="#1a2332"/>
+<circle cx="205.4" cy="150.2" r="3.5" fill="#1a2332"/>
+<circle cx="231.7" cy="159.0" r="3.5" fill="#1a2332"/>
+<circle cx="257.9" cy="161.6" r="3.5" fill="#1a2332"/>
+<circle cx="284.2" cy="202.0" r="3.5" fill="#1a2332"/>
+<circle cx="310.4" cy="178.6" r="3.5" fill="#1a2332"/>
+<circle cx="336.6" cy="197.9" r="3.5" fill="#1a2332"/>
+<circle cx="362.9" cy="205.7" r="3.5" fill="#1a2332"/>
+<circle cx="389.1" cy="210.6" r="3.5" fill="#1a2332"/>
+<circle cx="415.4" cy="135.9" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="441.6" cy="127.6" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="467.8" cy="131.7" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="494.1" cy="123.5" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="520.3" cy="115.2" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="546.6" cy="127.6" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="572.8" cy="119.3" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="599.0" cy="111.1" r="6" fill="#f4c04e" stroke="#d99a1c" stroke-width="1.5"/>
+<circle cx="625.3" cy="192.0" r="3.5" fill="#1a2332"/>
+<circle cx="651.5" cy="144.8" r="3.5" fill="#1a2332"/>
+<circle cx="677.8" cy="151.3" r="3.5" fill="#1a2332"/>
+<circle cx="704.0" cy="152.8" r="3.5" fill="#1a2332"/>
+<text x="48" y="288" font-size="13" fill="#4a5568">week</text>
+</svg>

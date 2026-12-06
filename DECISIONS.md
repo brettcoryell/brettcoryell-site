@@ -8,9 +8,10 @@ Read this before making any non-trivial change. These are rules, not suggestions
 ## Stack & Deployment
 
 - **Static only.** Plain HTML/CSS/JS — no framework, no build step, no Tailwind. Do not introduce any of these unless Brett explicitly asks.
+- **One approved exception (2026-12-05): the writing generator.** `tools/idm-build/` is a local Node script that turns *In Defense of Management* essays into static pages (`map.html`, `writing/`, `css/writing-tokens.css`). Brett runs it on his Mac; its output is committed. Vercel still runs no build, and no React or framework code ships to visitors. See `tools/idm-build/README.md`.
 - **Auto-deploys from `master`** via Vercel. One commit to master = one production deploy.
 - **DNS lives at Hover.** A records point to `76.76.21.21`. Do not touch DNS unless Brett is present.
-- **Local preview:** `python3 -m http.server 4242` from the repo root.
+- **Local preview:** `node tools/idm-build/serve.mjs` (port 4242), which mimics Vercel's `cleanUrls` so `/map` and `/writing/<slug>` resolve. `python3 -m http.server 4242` still works for the home page.
 
 ### Vercel subdomain CLI
 
@@ -115,8 +116,13 @@ The **photo credit** fades out when tagline line 4 floats up, and fades back in 
 - Background: sky-pale (`#dce8f0`). Left border: sky-deep (`#5b7d99`). Text: ink-colored italic.
 - Button links to `https://resume.brettcoryell.com`.
 
-### Writing section
-**Intentionally removed from the live page** pending real content.
+### Writing section (In Defense of Management)
+- Honey and the honeycomb appear **only** on writing pages (`/map`, `/writing/…`) and in the favicon mark. The rest of the site keeps the Site Design Guide. Writing-layer rules live in `DESIGN.md`.
+- Writing pages load `css/writing-tokens.css` (generated from the design system's `tokens.json`) and `css/writing.css`. The bundle's unprefixed tokens (`--surface`, `--lit`, …) are defined only inside `.idm-art`, so they cannot leak.
+- Maps, the mark and dimension drawings come from the design system's `bundle.js`, rendered to SVG unchanged. Do not redraw them.
+- Menu (Brett, 2026-12-05): Writing, The map, Projects, About. "Writing" appears only once at least one essay is published. Hero line 4 links to `/map`; the float animation still targets the Ariel button (retargeting it needs Brett's sign-off).
+
+**The old home-page writing block is intentionally removed from the live page** pending real content.
 - Markup is preserved verbatim in `_writing-section.html` at the repo root.
 - To restore: paste the block back between the Ariel band and the Projects section; add "Writing" back to both the top nav and footer nav. All CSS classes (`.writing-grid`, `.writing-card`, etc.) are already in `index.html` — no CSS work required.
 
