@@ -5,7 +5,8 @@
   "description": "Generates the brettcoryell.com writing section (map, writing index, articles, share images) from the in-defense-of-management repo. Output is static files committed to the site; Vercel does not run this.",
   "scripts": {
     "publish-writing": "node build.mjs",
-    "preview-fixture": "node build.mjs --fixture"
+    "preview-fixture": "node build.mjs --fixture",
+    "newsletter": "node newsletter.mjs"
   },
   "dependencies": {
     "js-yaml": "^4.3.2",

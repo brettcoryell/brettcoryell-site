@@ -42,8 +42,17 @@ wide: true                  # optional: run under the label column too
 ```
 ````
 
+## Newsletter (Kit)
+
+```bash
+npm run newsletter -- <slug> --issue 3 --date 2026-12-12   # one issue
+npm run newsletter -- --welcome                            # the welcome email skeleton
+```
+
+Writes the email images to this site's `email/` (commit and deploy them before sending) and the HTML to `in-defense-of-management/newsletter/`. How to send is in that folder's README. Email styles are inline, with colours resolved from `tokens.json`; SVG figures become 2× PNGs because most mail clients do not show SVG.
+
 ## Checking templates without a real essay
 
-`npm run preview-fixture` builds the placeholder essays in `fixtures/` into `.preview/` (ignored by git), never into the site. Serve it with `node serve.mjs .preview 4243`.
+`npm run preview-fixture` (then `node newsletter.mjs --fixture <slug> --issue 1 --date 2026-12-12` or `--fixture --welcome`) builds the placeholder essays in `fixtures/` into `.preview/` (ignored by git), never into the site. Serve it with `node serve.mjs .preview 4243`.
 
 Share images are captured by the installed Google Chrome through `playwright-core`.
