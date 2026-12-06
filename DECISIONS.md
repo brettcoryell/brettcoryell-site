@@ -54,6 +54,10 @@ DNS: resolves via a wildcard/shared A record at Hover (`76.76.21.21`) rather tha
 
 The comment inside `themes/default.css` restates this rule. DECISIONS.md is the enforcement point.
 
+### Link text colour (2026-12-05, Brett)
+
+Blue that is read as words (text links such as "Open →" and "Read →", and small card labels) uses `--color-text-link`: sky-ink `#3f6485`, 6.2:1 on white. Sky `#7a9cb8` (`--color-interactive`) is 2.9:1 on white, too light for text. It stays the colour for buttons, focus outlines and hover accents. This departs from Site Design Guide v1.1 §4.1 and §6.5 ("Read →" in sky) until the guide is updated. The token is in `default.css` in all five repos.
+
 ### Design Guide
 
 The canonical **Site Design Guide v1.1** lives in Google Drive at ID `1XvkBGW3RL7zGOcmezC_QZsa_GAS6-MUrFEFpLTCrod8`. It is the authority on color palette, type scale, spacing, and component patterns. Read it before making visual changes.
