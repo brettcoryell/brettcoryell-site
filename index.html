@@ -460,8 +460,27 @@
     var targetLeft = bRect.left + bRect.width  / 2 - lRect.width / 2;
     var targetTop  = bRect.top  - lRect.height - 28;
 
+    /* on first scroll, fade clone out and remove it.
+       Registered as soon as the clone exists, not inside requestAnimationFrame:
+       rAF does not run in hidden or throttled tabs, so a scroll there used to
+       leave the fixed clone stuck over the page (fix 2026-12-05). */
+    var cloneRemoved = false;
+    var removeCloneOnScroll = function () {
+      cloneRemoved = true;
+      clone.style.transition = 'opacity 0.6s ease';
+      clone.style.opacity    = '0';
+      setTimeout(function () {
+        if (clone.parentNode) clone.parentNode.removeChild(clone);
+        line.style.visibility = '';
+        if (photoCredit) photoCredit.style.opacity = '1';
+      }, 600);
+      window.removeEventListener('scroll', removeCloneOnScroll);
+    };
+    window.addEventListener('scroll', removeCloneOnScroll, { passive: true });
+
     requestAnimationFrame(function () {
       requestAnimationFrame(function () {
+        if (cloneRemoved) return;
         clone.style.transition = [
           'left 5s cubic-bezier(0.45,0.05,0.55,0.95)',
           'top 4s ease-in 1s',
@@ -470,19 +489,6 @@
         clone.style.left    = targetLeft + 'px';
         clone.style.top     = targetTop  + 'px';
         clone.style.opacity = '0.82';
-
-        /* on first scroll after float settles, fade clone out */
-        var removeCloneOnScroll = function () {
-          clone.style.transition = 'opacity 0.6s ease';
-          clone.style.opacity    = '0';
-          setTimeout(function () {
-            if (clone.parentNode) clone.parentNode.removeChild(clone);
-            line.style.visibility = '';
-            if (photoCredit) photoCredit.style.opacity = '1';
-          }, 600);
-          window.removeEventListener('scroll', removeCloneOnScroll);
-        };
-        window.addEventListener('scroll', removeCloneOnScroll, { passive: true });
       });
     });
   }, T1);
