@@ -1,0 +1,2 @@
+# Local tooling: not part of the site. Vercel serves the committed output only.
+tools/
