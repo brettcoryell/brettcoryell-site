@@ -58,6 +58,10 @@ The comment inside `themes/default.css` restates this rule. DECISIONS.md is the 
 
 Blue that is read as words (text links such as "Open →" and "Read →", and small card labels) uses `--color-text-link`: sky-ink `#3f6485`, 6.2:1 on white. Sky `#7a9cb8` (`--color-interactive`) is 2.9:1 on white, too light for text. It stays the colour for buttons, focus outlines and hover accents. This departs from Site Design Guide v1.1 §4.1 and §6.5 ("Read →" in sky) until the guide is updated. The token is in `default.css` in all five repos.
 
+### No tan (2026-12-05, Brett)
+
+Brett does not want tan. `--color-accent-warm` (`#c4956a`) was removed from `default.css` in all five repos, and the unused `--primitive-warm` and `--primitive-coral` from this site's `index.html`. Coral `--color-accent-path` (`#D85A30`) stays in the shared theme: Polaris uses it for Must-fix pills and its path accent, and Token Burn uses coral as `--tb-accent`. Site Design Guide v1.1 §4.1 still lists `warm` until it is updated.
+
 ### Design Guide
 
 The canonical **Site Design Guide v1.1** lives in Google Drive at ID `1XvkBGW3RL7zGOcmezC_QZsa_GAS6-MUrFEFpLTCrod8`. It is the authority on color palette, type scale, spacing, and component patterns. Read it before making visual changes.
