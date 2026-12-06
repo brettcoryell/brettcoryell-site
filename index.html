@@ -118,6 +118,9 @@
 
   /* span wrapping line 4 — no static styling; backdrop handled entirely by JS clone */
   .line-bg { background: none; padding: 0; }
+  /* Line 4 links to the map. Class, not #lastLine, so the float clone keeps the look. */
+  .hero-line-link { color: inherit; text-decoration: none; }
+  .hero-line-link:hover, .hero-line-link:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
 
 
   /* ── ARIEL BAND ───────────────────────────────────────── */
@@ -279,6 +282,7 @@
 <nav class="nav" id="nav">
   <a class="nav-name" href="/">Brett Coryell</a>
   <div class="nav-links">
+    <a href="/map">The map</a>
     <a href="#projects">Projects</a>
     <a href="#about">About</a>
   </div>
@@ -292,7 +296,7 @@
       <p>I spent 30 years making technology work.</p>
       <p>It always comes down to people.</p>
       <p>What I've learned is here.</p>
-      <p id="lastLine"><span class="line-bg">If managing well still matters to you, have a look.</span></p>
+      <p id="lastLine"><span class="line-bg"><a class="hero-line-link" href="/map">If managing well still matters to you, have a look.</a></span></p>
     </div>
   </div>
   <div class="photo-credit">
@@ -369,6 +373,7 @@
   <div class="footer-inner">
     <span class="footer-copy">© <span id="footer-year">2026</span> Brett Coryell</span>
     <div class="footer-links">
+      <a href="/map">The map</a>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
       <span style="color:rgba(255,255,255,0.2);user-select:none;">|</span>
